@@ -1,0 +1,11 @@
+button {
+  margin: 10px;
+  padding: 7px;
+}
+#home-page a {
+  text-decoration: none;
+  color: black;
+}
+body {
+  padding-top: 50px;
+}
