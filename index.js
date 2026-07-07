@@ -15,6 +15,8 @@ addCart.addEventListener("click", function () {
       document.getElementById("new-quantity").innerHTML =
         "<button>Add To Cart</button>";
       deCart.outerHTML = "";
+      inCart.outerHTML = "";
+      s;
     } else {
       document.getElementById("new-quantity").textContent = cartQuantity;
     }
@@ -25,10 +27,6 @@ addCart.addEventListener("click", function () {
   inCart.addEventListener("click", function () {
     cartQuantity++;
     document.getElementById("new-quantity").textContent = cartQuantity;
-    if (cartQuantity < 0) {
-      inCart.outerHTML = "";
-    }
-
     console.log(`cart quantity: ${cartQuantity}`);
   });
 });
