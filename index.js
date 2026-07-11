@@ -11,7 +11,8 @@ function setupAddCart() {
             <span id="new-quantity">1</span>
             <button id="in-cart">+</button>
         `;
-    console.log(`cart:${cartQuantity}`);
+    document.getElementById("quantity-display").innerHTML = cartQuantity;
+    document.getElementById("quantity-display").style.display = "block";
     setupQuantityButtons();
   });
 }
@@ -28,19 +29,23 @@ function setupQuantityButtons() {
       document.getElementById("new-quantity").outerHTML =
         `<button id="add-cart">ADD TO CART</button>`;
       inCart.outerHTML = "";
+      document.getElementById("quantity-display").textContent = "";
+      document.getElementById("quantity-display").style.display = "none";
 
       // Attach the click event to the new button
       setupAddCart();
     } else {
-      console.log(`cart:${cartQuantity}`);
       document.getElementById("new-quantity").textContent = cartQuantity;
+      document.getElementById("quantity-display").textContent = cartQuantity;
+      document.getElementById("quantity-display").style.display = "block";
     }
   });
 
   inCart.addEventListener("click", function () {
     cartQuantity++;
-    console.log(`cart:${cartQuantity}`);
     document.getElementById("new-quantity").textContent = cartQuantity;
+    document.getElementById("quantity-display").textContent = cartQuantity;
+    document.getElementById("quantity-display").style.display = "block";
   });
 }
 
