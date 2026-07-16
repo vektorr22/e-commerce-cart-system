@@ -13,6 +13,7 @@ function setupAddCart() {
         `;
     document.getElementById("quantity-display").innerHTML = cartQuantity;
     document.getElementById("quantity-display").style.display = "block";
+    document.getElementById("quantity-display").style.backgroundColor = "white";
     setupQuantityButtons();
   });
 }
